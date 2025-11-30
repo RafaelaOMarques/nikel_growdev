@@ -2,7 +2,7 @@
 
 📌 <b>Sobre o Projeto</b>
 
-O <b>NIKEL</b> é um projeto desenvolvido como parte da formação Code 2.0 da GrowDev, com foco na prática dos fundamentos essenciais de desenvolvimento web: HTML, CSS e JavaScript.
+O <b>NIKEL</b> é um projeto desenvolvido como parte da formação Codaí 2.0 da GrowDev, com foco na prática dos fundamentos essenciais de desenvolvimento web: HTML, CSS e JavaScript.
 Ele simula uma aplicação simples de controle financeiro, permitindo exercitar lógica de programação, manipulação de DOM, armazenamento local e boas práticas de organização de código.
 
 🚀 <b>Tecnologias Utilizadas</b>
